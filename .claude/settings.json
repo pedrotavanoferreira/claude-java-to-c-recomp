@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Read",
+      "Bash(javap:*)",
+      "Bash(java:*)",
+      "Bash(gcc:*)",
+      "Bash(clang:*)",
+      "Bash(python:*)",
+      "Bash(python3:*)",
+      "Bash(bash .claude/skills/*:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)"
+    ],
+    "deny": [
+      "Bash(rm -rf:*)",
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "Bash(git push:*)"
+    ]
+  }
+}

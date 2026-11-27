@@ -1,0 +1,5 @@
+# APIs do JDK suportadas pelo runtime (uma por linha). Atualize ao adicionar shims.
+# Formato: pkg/Classe (classe inteira) ou pkg/Classe.metodo
+java/lang/Object
+java/lang/System.arraycopy
+java/io/PrintStream.println
